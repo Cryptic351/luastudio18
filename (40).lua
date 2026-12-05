@@ -1,4 +1,4 @@
--- LUA STUDIO | Pixel Intro + Loader
+[[LUA STUDIO ON TOP]]
 
 repeat task.wait() until game:IsLoaded()
 
